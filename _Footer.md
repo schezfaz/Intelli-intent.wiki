@@ -1,3 +1,2 @@
 
-***
-BaScheD-Bot@2020
+BaScheD-Bot©2020
